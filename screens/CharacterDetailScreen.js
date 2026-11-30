@@ -46,9 +46,14 @@ export default function CharacterDetailScreen({ route, navigation }) {
           <Text style={styles.value}>{character.origin?.name || 'Neznano'}</Text>
         </View>
 
-        <View style={[styles.row, styles.lastRow]}>
+        <View style={styles.row}>
           <Text style={styles.label}>Zadnja lokacija:</Text>
           <Text style={styles.value}>{character.location?.name || 'Neznano'}</Text>
+        </View>
+
+        <View style={[styles.row, styles.lastRow]}>
+          <Text style={styles.label}>Število epizod:</Text>
+          <Text style={styles.value}>{character.episode?.length || 0}</Text>
         </View>
       </View>
     </ScrollView>
